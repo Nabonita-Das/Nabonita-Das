@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#9a3412" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g filter="url(#sh)">
+    <rect x="80" y="70" width="1040" height="490" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="80" y="70" width="1040" height="44" rx="18" fill="#f1f5f9"/>
+  <rect x="80" y="96" width="1040" height="18" fill="#f1f5f9"/>
+  <circle cx="112" cy="92" r="7" fill="#f87171"/>
+  <circle cx="136" cy="92" r="7" fill="#fbbf24"/>
+  <circle cx="160" cy="92" r="7" fill="#34d399"/>
+  <rect x="200" y="80" width="560" height="24" rx="12" fill="#ffffff"/>
+  <text x="220" y="97" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#64748b">nabonita-das.github.io/Bangladesh_Platform</text>
+  <rect x="80" y="114" width="1040" height="96" fill="url(#bar)"/>
+  <text x="120" y="160" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff">Bangladesh Platform</text>
+  <text x="120" y="190" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#ffedd5">Everything for Bangladesh in one place</text>
+  <rect x="930" y="146" width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.95"/>
+  <text x="1005" y="169" text-anchor="middle" font-family="'Segoe UI', 'Nirmala UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#ea580c">EN | বাংলা</text>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#7c2d12" text-anchor="middle">
+    <rect x="120" y="240" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="230" y="292">Today's News</text>
+    <rect x="365" y="240" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="475" y="292">Bazar Prices</text>
+    <rect x="610" y="240" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="720" y="292">Education</text>
+    <rect x="855" y="240" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="965" y="292">Health Services</text>
+    <rect x="120" y="350" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="230" y="402">Marketplace</text>
+    <rect x="365" y="350" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="475" y="402">Jobs &amp; Services</text>
+    <rect x="610" y="350" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="720" y="402">Weather by City</text>
+    <rect x="855" y="350" width="220" height="90" rx="14" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+    <text x="965" y="402">Verified Ads</text>
+  </g>
+  <rect x="210" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="455" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="700" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="945" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="210" y="368" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="455" y="368" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="700" y="368" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="945" y="368" width="40" height="5" rx="2.5" fill="#f97316"/>
+  <rect x="120" y="470" width="955" height="56" rx="12" fill="#1e293b"/>
+  <text x="597" y="505" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#e2e8f0" letter-spacing="1">Figma  ·  React  ·  Vite  ·  Tailwind CSS  ·  GitHub Pages</text>
+  <text x="600" y="600" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9a3412">Designed and built by Nabonita Das</text>
+</svg>
