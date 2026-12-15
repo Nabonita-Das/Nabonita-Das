@@ -40,11 +40,65 @@
 
 <h2>🚀 Featured Projects</h2>
 
-| Project | What it does | Tools |
-|---|---|---|
-| [Label-Efficient Node Classification](https://github.com/Nabonita-Das/Cs_581_final_project) | Node classification under distribution shift using active learning and graph neural networks | Python, PyTorch, GNNs |
-| [MLP vs. CNN for Fashion Image Classification](https://github.com/Nabonita-Das/ece5831-2026-final-project) | Compares multilayer perceptrons and convolutional neural networks for image classification | Python, Deep Learning |
-| [Computer Graphics and Visual Computing](https://github.com/Nabonita-Das/Computer-Graphics-and-Visual-Computing) | Projects and experiments in computer graphics and visual computing | Python, Jupyter |
+<table>
+  <tr>
+    <th>Preview</th>
+    <th>Project</th>
+    <th>Question</th>
+    <th>What I found</th>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/Nabonita-Das/Cs_581_final_project/main/docs/images/learning_curves.png" width="260" alt="Learning curves"></td>
+    <td><a href="https://github.com/Nabonita-Das/Cs_581_final_project">Label-efficient node classification</a><br><sub>CIS 581 · team project</sub></td>
+    <td>Can smart label selection train graph models with fewer labels?</td>
+    <td>Margin sampling matched random sampling's accuracy with about 1.76× fewer labels on ogbn-arxiv and 1.68× fewer on ogbn-products</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/Nabonita-Das/Cs_581_final_project/main/docs/images/correct_and_smooth.png" width="260" alt="Correct and Smooth results"></td>
+    <td><a href="https://github.com/Nabonita-Das/Cs_581_final_project">Correct &amp; Smooth on graphs</a><br><sub>CIS 581</sub></td>
+    <td>Does Correct &amp; Smooth post-processing improve accuracy?</td>
+    <td>Added about 2.7–4.8 points on ogbn-arxiv and 4.2–6.3 points on ogbn-products</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/Nabonita-Das/Cs_581_final_project/main/docs/images/explanations.png" width="260" alt="GNN explanation results"></td>
+    <td><a href="https://github.com/Nabonita-Das/Cs_581_final_project">Explaining GNN predictions</a><br><sub>CIS 581</sub></td>
+    <td>Which explanation methods are most faithful to the model?</td>
+    <td>Occlusion and integrated gradients were about 4× as necessary as random edges; GNNExplainer was close to random</td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/Nabonita-Das/ece5831-2026-final-project/main/5_Figures_and_Results/figures/06_test_accuracy.png" width="260" alt="Test accuracy comparison"></td>
+    <td><a href="https://github.com/Nabonita-Das/ece5831-2026-final-project">MLP vs. CNN for fashion images</a><br><sub>ECE 5831 · team project</sub></td>
+    <td>How do CNNs compare with MLPs for fashion image classification?</td>
+    <td>Full comparison of accuracy, calibration, Grad-CAM explanations and robustness</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/badge/8-Labs-a78bfa?style=for-the-badge" alt="8 labs"></td>
+    <td><a href="https://github.com/Nabonita-Das/Computer-Graphics-and-Visual-Computing">Computer graphics and visual computing</a></td>
+    <td>How are images and 3D scenes created and processed?</td>
+    <td>Eight hands-on labs in computer graphics and visual computing</td>
+  </tr>
+</table>
+
+<h2>📚 Coursework</h2>
+
+<table>
+  <tr>
+    <th>Assignment</th>
+    <th>Topic</th>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Nabonita-Das/HW5-Forward-Propagation">ECE 5831 · HW 5</a></td>
+    <td>Forward propagation in neural networks</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Nabonita-Das/HW-8">ECE 5831 · HW 8</a></td>
+    <td>Neural network homework</td>
+  </tr>
+</table>
+
+<h2>🧰 Tools I've used in these projects</h2>
+
+Python · PyTorch · Graph Neural Networks · Active Learning · Jupyter · LangChain · LangGraph
 
 <h2>📊 GitHub Stats</h2>
 
