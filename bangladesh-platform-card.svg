@@ -48,6 +48,6 @@
   </g>
   <rect x="210" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="455" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="700" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="945" y="258" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="210" y="368" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="455" y="368" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="700" y="368" width="40" height="5" rx="2.5" fill="#f97316"/><rect x="945" y="368" width="40" height="5" rx="2.5" fill="#f97316"/>
   <rect x="120" y="470" width="955" height="56" rx="12" fill="#1e293b"/>
-  <text x="597" y="505" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#e2e8f0" letter-spacing="1">Figma  ·  React  ·  Vite  ·  Tailwind CSS  ·  GitHub Pages</text>
+  <text x="597" y="505" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#e2e8f0" letter-spacing="1">React  ·  Vite  ·  Tailwind CSS  ·  JavaScript  ·  GitHub Pages</text>
   <text x="600" y="600" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9a3412">Designed and built by Nabonita Das</text>
 </svg>
