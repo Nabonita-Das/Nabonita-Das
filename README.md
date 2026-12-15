@@ -26,7 +26,7 @@
 <h2>🛠️ Tech Stack</h2>
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,js,html,css,git,github&theme=dark" alt="Skills">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,react,vite,tailwind,figma,js,html,css,git,github&theme=dark" alt="Skills">
 </p>
 
 <p>
@@ -46,6 +46,12 @@
     <th>Project</th>
     <th>Question</th>
     <th>What I found</th>
+  </tr>
+  <tr>
+    <td><a href="https://nabonita-das.github.io/Bangladesh_Platform/"><img src="./bangladesh-platform-card.svg" width="260" alt="Bangladesh Platform preview"></a></td>
+    <td><a href="https://github.com/Nabonita-Das/Bangladesh_Platform">Bangladesh Platform</a><br><sub>Personal project · <a href="https://nabonita-das.github.io/Bangladesh_Platform/">Live website</a></sub></td>
+    <td>Can people in Bangladesh find news, bazar prices, services and ads in one place?</td>
+    <td>Designed in Figma and built a bilingual (English and Bangla) React website with 20+ sections, now live on GitHub Pages</td>
   </tr>
   <tr>
     <td><img src="https://raw.githubusercontent.com/Nabonita-Das/Cs_581_final_project/main/docs/images/learning_curves.png" width="260" alt="Learning curves"></td>
@@ -98,7 +104,7 @@
 
 <h2>🧰 Tools I've used in these projects</h2>
 
-Python · PyTorch · Graph Neural Networks · Active Learning · Jupyter · LangChain · LangGraph
+Python · PyTorch · Graph Neural Networks · Active Learning · Jupyter · LangChain · LangGraph · React · Vite · Tailwind CSS · Figma
 
 <h2>📊 GitHub Stats</h2>
 
