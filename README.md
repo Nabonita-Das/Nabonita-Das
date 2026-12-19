@@ -99,11 +99,11 @@
     <th>Topic</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/Nabonita-Das/HW5-Forward-Propagation">ECE 5831 · HW 5</a></td>
+    <td><a href="https://github.com/Nabonita-Das/ece-5831-2026-assignments/tree/main/A_05">ECE 5831 · HW 5</a></td>
     <td>Forward propagation in neural networks</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Nabonita-Das/HW-8">ECE 5831 · HW 8</a></td>
+    <td><a href="https://github.com/Nabonita-Das/ece-5831-2026-assignments/tree/main/A_08">ECE 5831 · HW 8</a></td>
     <td>Neural network homework</td>
   </tr>
 </table>
