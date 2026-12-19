@@ -84,10 +84,10 @@
     <td>My from-scratch NumPy network reached 97.49% on MNIST; with only 300 cat and dog images, a pretrained VGG16 averaged 94.8% vs. 67.5% for a CNN trained from scratch</td>
   </tr>
   <tr>
-    <td align="center"><img src="https://img.shields.io/badge/8-Labs-a78bfa?style=for-the-badge" alt="8 labs"></td>
-    <td><a href="https://github.com/Nabonita-Das/Computer-Graphics-and-Visual-Computing">Computer graphics and visual computing</a></td>
+    <td><img src="./computer-graphics-labs.png" width="260" alt="Ray tracing, a Blender road scene, a textured cube and a shader triangle from my labs"></td>
+    <td><a href="https://github.com/Nabonita-Das/Computer-Graphics-and-Visual-Computing">Computer graphics and visual computing</a><br><sub>CIS 515 · eight labs</sub></td>
     <td>How are images and 3D scenes created and processed?</td>
-    <td>Eight hands-on labs in computer graphics and visual computing</td>
+    <td>Built a ray tracer with reflection and refraction, OpenGL textures and shaders, and a 96-image Blender dataset of a road construction site for autonomous driving</td>
   </tr>
 </table>
 
