@@ -78,6 +78,12 @@
     <td>Full comparison of accuracy, calibration, Grad-CAM explanations and robustness</td>
   </tr>
   <tr>
+    <td><img src="https://raw.githubusercontent.com/Nabonita-Das/ece-5831-2026-assignments/main/A_09/docs/images/final_comparison.png" width="260" alt="Transfer learning results"></td>
+    <td><a href="https://github.com/Nabonita-Das/ece-5831-2026-assignments">Neural networks: from NumPy to transfer learning</a><br><sub>ECE 5831 · nine assignments</sub></td>
+    <td>How do neural networks work, and how well do they learn from limited data?</td>
+    <td>My from-scratch NumPy network reached 97.49% on MNIST; with only 300 cat and dog images, a pretrained VGG16 averaged 94.8% vs. 67.5% for a CNN trained from scratch</td>
+  </tr>
+  <tr>
     <td align="center"><img src="https://img.shields.io/badge/8-Labs-a78bfa?style=for-the-badge" alt="8 labs"></td>
     <td><a href="https://github.com/Nabonita-Das/Computer-Graphics-and-Visual-Computing">Computer graphics and visual computing</a></td>
     <td>How are images and 3D scenes created and processed?</td>
