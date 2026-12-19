@@ -54,6 +54,12 @@
     <td>Built a bilingual (English and Bangla) React website with 20+ sections, now live on GitHub Pages</td>
   </tr>
   <tr>
+    <td><a href="https://nabonita-das.github.io/Campus-Events/"><img src="./campus-events.png" width="260" alt="Campus Event Management System preview"></a></td>
+    <td><a href="https://github.com/Nabonita-Das/Campus-Events">Campus Event Management System</a><br><sub>Software Engineering, Fall 2025 · Group project, updated by me in December 2026 · <a href="https://nabonita-das.github.io/Campus-Events/">Live website</a></sub></td>
+    <td>Can students, organizers and admins manage campus events in one place?</td>
+    <td>Yes, as a working demo with three roles you can try in one click. I added a calendar view, automatic waitlist seats and a seats chart, and fixed date and check-in errors. All 66 automated checks passed.</td>
+  </tr>
+  <tr>
     <td><img src="https://raw.githubusercontent.com/Nabonita-Das/Cs_581_final_project/main/docs/images/learning_curves.png" width="260" alt="Learning curves"></td>
     <td><a href="https://github.com/Nabonita-Das/Cs_581_final_project">Label-efficient node classification</a><br><sub>CIS 581 · team project</sub></td>
     <td>Can smart label selection train graph models with fewer labels?</td>
